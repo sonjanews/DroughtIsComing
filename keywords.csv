@@ -5,11 +5,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ernte Dürre',de,Impacts,#458D49,#8dad69,1,0.144745885603435
 'Wasserknappheit',de,Impacts,#357d49,#7eae80,1,0.1301465196376112
 'Klimawandel Trockenheit',de,Causes,#e8aa1a,#e8b41a,2,0.116845208160878
-'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.0867830746671691
 'Regenmangel',de,Hazard,#b13040,#9f4e4e,1,0.0784416772694635
 'Wasserkrise',de,Impacts,#357d49,#7eae80,1,0.0776090242138595
 'Dürre steigende Preise',de,Impacts,#257d59,#7eae80,1,0.0761122550083726
 'Hungersnot',de,Impacts,#458d49,#7eae80,1,0.0759133663475345
+'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.07466571846709373
 'Wasser sparen',de,Adaptation,#9837cc,#8c0ad1,3,0.0721964579880654
 'Wassermangel',de,Impacts,#357d49,#7eae80,2,0.0660073407243864
 'Dürre teuer',de,Impacts,#157552,#7eae80,1,0.0658495734874533
@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hitzewelle Verdunstung',de,Causes,#e8aa1a,#efc565,1,0.0346869336874771
 'Dürre Evakuierung',de,Mitigation,#348ad6,#70aadd,1,0.0321877936375703
 'Versalzung',de,Causes,#e8aa1a,#f3d57c,1,0.0317084252497093
-'Anpassungsstrategien',de,Resilience,#5df0e1,#65dfef,1,0.026083333248715306
+'Anpassungsstrategien',de,Resilience,#5df0e1,#65dfef,1,0.0260833332487153
 'Ernteausfall Dürre',de,Impacts,#458D49,#8dad69,1,0.0162521178754828
 'Ertragsverluste',de,Vulnerability,#6e030a,#96030d,1,0.0137534252864933
 'Day Zero Wasser',de,Impacts,#558d39,#7eae80,1,0.004902629450172
