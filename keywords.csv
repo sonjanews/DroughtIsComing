@@ -9,7 +9,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Wasserkrise',de,Impacts,#357d49,#7eae80,1,0.0776090242138595
 'Dürre steigende Preise',de,Impacts,#257d59,#7eae80,1,0.0761122550083726
 'Hungersnot',de,Impacts,#458d49,#7eae80,1,0.0759133663475345
-'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.07466571846709373
+'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.0746657184670937
 'Wasser sparen',de,Adaptation,#9837cc,#8c0ad1,3,0.0721964579880654
 'Wassermangel',de,Impacts,#357d49,#7eae80,2,0.0660073407243864
 'Dürre teuer',de,Impacts,#157552,#7eae80,1,0.0658495734874533
@@ -32,5 +32,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ernterückgang',de,Vulnerability,#6e030a,#96030d,1,0.0007525335790856
 'Bewässerungsmanagement',de,Resilience,#5df0e1,#65dfef,1,0.0007079700635969
 'Dürre Wasserrationierung',de,Adaptation,#9837cc,#8c0ad1,1,0.0005643121184226
-'Desertifikationstendenz',de,Vulnerability,#6e030a,#96030d,1,0.0003921053209127
+'Desertifikationstendenz',de,Vulnerability,#6e030a,#96030d,1,0.000333289522775795
 'Bodenfeuchtigkeitserhalt',de,Resilience,#5df0e1,#65dfef,1,0.000147882331856
