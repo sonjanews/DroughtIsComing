@@ -6,12 +6,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Wasserknappheit',de,Impacts,#357d49,#7eae80,1,0.1301465196376112
 'Klimawandel Trockenheit',de,Causes,#e8aa1a,#e8b41a,1,0.0993189069367462
 'Wasserkrise',de,Impacts,#357d49,#7eae80,1,0.0776090242138595
-'Dürre steigende Preise',de,Impacts,#257d59,#7eae80,1,0.0761122550083726
 'Hungersnot',de,Impacts,#458d49,#7eae80,1,0.0759133663475345
 'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.0746657184670937
 'Wasser sparen',de,Adaptation,#9837cc,#8c0ad1,3,0.0721964579880654
-'Regenmangel',de,Hazard,#b13040,#9f4e4e,1,0.06667542567904397
+'Regenmangel',de,Hazard,#b13040,#9f4e4e,1,0.0666754256790439
 'Dürre teuer',de,Impacts,#157552,#7eae80,1,0.0658495734874533
+'Dürre steigende Preise',de,Impacts,#257d59,#7eae80,1,0.06469541675711671
 'Trockenstress',de,Impacts,#428e47,#8dad69,1,0.0632695663957666
 'Dürre Wasserversorgung',de,Hazard,#c13030,#cb5050,1,0.0609646496919195
 'Wassermangel',de,Impacts,#357d49,#7eae80,1,0.0561065846157284
