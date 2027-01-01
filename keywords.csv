@@ -5,12 +5,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ernte Dürre',de,Impacts,#458D49,#8dad69,1,0.144745885603435
 'Wasserknappheit',de,Impacts,#357d49,#7eae80,1,0.1301465196376112
 'Klimawandel Trockenheit',de,Causes,#e8aa1a,#e8b41a,1,0.0993189069367462
-'Regenmangel',de,Hazard,#b13040,#9f4e4e,1,0.0784416772694635
 'Wasserkrise',de,Impacts,#357d49,#7eae80,1,0.0776090242138595
 'Dürre steigende Preise',de,Impacts,#257d59,#7eae80,1,0.0761122550083726
 'Hungersnot',de,Impacts,#458d49,#7eae80,1,0.0759133663475345
 'Wassermanagement',de,Adaptation,#9837cc,#62178a,1,0.0746657184670937
 'Wasser sparen',de,Adaptation,#9837cc,#8c0ad1,3,0.0721964579880654
+'Regenmangel',de,Hazard,#b13040,#9f4e4e,1,0.06667542567904397
 'Dürre teuer',de,Impacts,#157552,#7eae80,1,0.0658495734874533
 'Trockenstress',de,Impacts,#428e47,#8dad69,1,0.0632695663957666
 'Dürre Wasserversorgung',de,Hazard,#c13030,#cb5050,1,0.0609646496919195
@@ -25,7 +25,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Versalzung',de,Causes,#e8aa1a,#f3d57c,1,0.0274022214622529
 'Anpassungsstrategien',de,Resilience,#5df0e1,#65dfef,1,0.0260833332487153
 'Ernteausfall Dürre',de,Impacts,#458D49,#8dad69,1,0.0162521178754828
-'Ertragsverluste',de,Vulnerability,#6e030a,#96030d,1,0.010064388019491404
+'Ertragsverluste',de,Vulnerability,#6e030a,#96030d,1,0.0100643880194914
 'Day Zero Wasser',de,Impacts,#558d39,#7eae80,1,0.0041672350326462
 'Klimasensibilität',de,Vulnerability,#6e030a,#96030d,1,0.0012231233461356
 'Bodenverschlechterung',de,Vulnerability,#6e030a,#96030d,1,0.0012231233461355
